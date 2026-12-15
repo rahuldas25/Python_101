@@ -1,0 +1,44 @@
+Data Types:
+
+Numeric: int (whole number without decimals : eg x=10)
+         float (Whole number with decimals points : eg, X=1.5)
+         boolean (Logical values either TRUE(1) and FALSE(0))
+         complex (Numbers with Real and imaginary part : eg, `c=7+9j` supports mathematics with complex number)
+
+
+Sequence: 1) list: (Use Square Brackets `[]` | Mutable | eg, l=[2,4,6,8,10]
+          2) tuple: (Use round brackets `()` | immutable (can't modify, add, delete after creation ) | Appears similar to a list but fixed | eg, t=(9,7,4,2,5)
+          3) string: (use Enclose in single or double brackets `'' OR ""` | immutable (can't modify, add, delete after creation ) | Represents a sequence of character | eg, "python"
+
+
+Set: 1) set: stores only distinct values | Unorder | Mutable | use in curly brackets `{}`            | Eg, s={3,7,2,9,5}
+
+
+Dictionary: 1) dict: Stores data as unique keys associate with values | Keys must be                   unique and Values should be duplicate | preserves insertion order |                     Mutable | Used `  {key:"name":value:"rahul"}`
+
+
+# Numeric and Boolean Types
+x = 10          # int
+y = 19.25       # float
+b = True        # bool (also can be 1/0)
+c = 7 + 9j      # complex (real + imaginary part)
+
+# List (Mutable / Changeable)
+L = [2, 4, 6, 8, 10]
+print(L[0])     # Access by index: prints 2
+L[3] = 7        # Modify element at index 3
+L.append(12)    # Add element at end
+print(L)
+
+# Tuple (Immutable / Unchangeable)
+t = (9, 7, 4, 2, 5)
+print(t[2])     # Access by index: prints 4
+
+# String (Immutable sequence of characters)
+s = "python"
+print(s[1])     # Access by index: prints 'y'
+
+# Set (Unordered, unique elements only)
+S = {3, 7, 2, 9, 5, 9}  # Duplicate 9 is automatically ignored
+print(S)
+
