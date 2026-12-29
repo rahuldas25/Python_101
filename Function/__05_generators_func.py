@@ -1,8 +1,10 @@
 r=range(4)
-print(r) #range(0, 4)
+print(r)  # range(0, 4)
+
+
 def f(n):
-    i=0
-    while i<5:
+    i = 0
+    while i < 5:
         yield i
         i=i+1
 values=f(5)
