@@ -27,5 +27,10 @@ mixed_param() # 5 9 ()
 def mixed_param(*args,a,b):
     print(a,b,args)
 mixed_param(10,20,a=52,b=85) # 52 85 (10, 20)
-mixed_param() #Type_error mixed_param() missing 2 required keyword-only arguments: 'a' and 'b'
+#mixed_param() #Type_error mixed_param() missing 2 required keyword-only arguments: 'a' and 'b'
 
+def fun(*args):
+    print(args,len(args))
+
+L1=[10,20,30]
+fun(*L1) #(10, 20, 30) 3
